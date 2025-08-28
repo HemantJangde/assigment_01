@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@import "@fortawesome/fontawesome-free/css/all.min.css";
+
+.header {
+  display: flex;
+  flex-direction: column;
+  background-color: #f8f9fa;
+}
+
+.address {
+  background-color: #343a40;
+  color: #ffffff;
+  padding: 10px;
+  text-align: center;
+}
+
+.contact-info {
+  background-color: #c0392b; /* Red color for the contact info */
+  color: #ffffff;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 50px;
+}
+
+.nav-bar {
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.nav-bar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-bar li {
+  margin: 0 15px;
+  cursor: pointer;
+}
+
+.quote-button {
+  background-color: #34495e; /* Dark button color */
+  color: #ffffff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 10px auto;
+  display: block; /* Center the button */
+}
